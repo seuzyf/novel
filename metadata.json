@@ -1,0 +1,5 @@
+{
+  "name": "AI Novel Generator",
+  "description": "A step-by-step novel generation tool using Gemini API. Brainstorm, outline, and generate a full novel chapter by chapter.",
+  "requestFramePermissions": []
+}
